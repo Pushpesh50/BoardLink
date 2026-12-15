@@ -1,0 +1,24 @@
+{
+  "name": "boardlink",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BoardLink - Full Stack Web Application (React, Tailwind CSS, Express, MongoDB, Docker)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c cyan,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "lint": "npm --prefix server run lint && npm --prefix client run lint",
+    "lint:security": "npm --prefix server run lint:security && npm --prefix client run lint:security",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
