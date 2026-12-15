@@ -1,0 +1,32 @@
+{
+  "name": "boardlink-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BoardLink Express API server skeleton",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "lint": "eslint .",
+    "lint:security": "eslint . --rule \"security/detect-object-injection: error\"",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "mongoose": "^9.13.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-security": "^4.2.1",
+    "globals": "^15.15.0",
+    "nodemon": "^3.1.14"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
